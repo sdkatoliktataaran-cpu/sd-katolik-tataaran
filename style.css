@@ -1,0 +1,397 @@
+/* =======================
+   RESET & DASAR
+======================= */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f5f7fa;
+    text-align: center;
+}
+
+/* =======================
+   CONTAINER
+======================= */
+.container {
+    width: 85%;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+/* =======================
+   HEADER
+======================= */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #004aad;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    display: block;
+}
+.header h1 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #004aad;
+    padding: 10px 20px;
+}
+
+/* BAGIAN LOGO + NAMA */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* LOGO DIPAKSA KECIL */
+.logo-area img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+/* NAMA SEKOLAH */
+.logo-area h1 {
+    font-size: 18px;
+    margin: 0;
+}
+
+/* =======================
+   NAVBAR
+======================= */
+nav {
+    background: white;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+nav a.active {
+    border-bottom: 3px solid #ff9800;
+    padding-bottom: 5px;
+}
+
+nav a {
+    color: rgb(63, 61, 61);
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #ff9800;
+    transform: translateY(-2px);
+}
+
+/* =======================
+   HERO
+======================= */
+.hero {
+    background: linear-gradient(rgba(53, 118, 203, 0.6), rgba(0,74,173,0.6)),
+                url('images/sekolah.jpeg');
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-shadow: 2px 2px 5px black;
+}
+.hero h1 {
+    font-size: 28px;
+    margin: 5px 0;
+    animation: fadeIn 1s ease;
+}
+
+.hero h2 {
+    font-size: 18px;
+    margin: 0;
+    animation: muncul 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =======================
+   JUDUL
+======================= */
+h2 {
+    color: #004aad;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+/* =======================
+   CARD (KOTAK)
+======================= */
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* =======================
+   GRID (UNTUK PROFIL)
+======================= */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.grid .card {
+    width: 45%;
+    text-align: center;
+}
+
+/* =======================
+   FOTO PROFIL
+======================= */
+.foto {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.foto:hover {
+    transform: scale(1.05);
+}
+
+/* =======================
+   BIODATA (TABEL)
+======================= */
+.biodata {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.biodata td {
+    padding: 6px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.biodata tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* =======================
+   GALERI
+======================= */
+.galeri {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.galeri img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.galeri img:hover {
+    transform: scale(1.05);
+}
+
+/* POPUP */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup img {
+    max-width: 80%;
+    max-height: 80%;
+    border-radius: 10px;
+}
+
+.popup:target {
+    display: flex;
+}
+
+/* tombol close */
+.close {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+}
+.popup {
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.popup:target {
+    display: flex;
+    opacity: 1;
+}
+
+/* =======================
+   AGENDA
+======================= */
+.agenda {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.agenda th {
+    background-color: #004aad;
+    color: white;
+    padding: 10px;
+}
+
+.agenda td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.agenda tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* =======================
+   LIST
+======================= */
+ul {
+    text-align: left;
+    width: 60%;
+    margin: auto;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+    background: #004aad;
+    color: white;
+    text-align: center;
+    padding: 5px;
+    margin-top: 40px;
+    border-radius: 10px;
+    line-height: 1,6;
+}
+p {
+    line-height: 1.6;
+}
+
+/* =======================
+   BUAT HP
+======================= */
+@media (max-width: 768px) {
+
+    /* container full */
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    /* header jadi ke bawah */
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* menu turun ke bawah */
+    nav {
+        margin-top: 10px;
+    }
+
+    /* card full */
+    .card {
+        width: 100%;
+    }
+
+    /* grid jadi 1 kolom */
+    .grid, .grid-2, .grid-3 {
+        flex-direction: column;
+    }
+
+    /* gambar galeri lebih kecil */
+    .galeri img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* hero lebih kecil */
+    .hero {
+        height: 200px;
+    }
+
+    .hero h1 {
+        font-size: 20px;
+    }
+
+    .hero h2 {
+        font-size: 14px;
+    }
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+button {
+    background: #004aad;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #003080;
+}

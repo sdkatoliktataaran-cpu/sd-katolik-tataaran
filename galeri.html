@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Galeri - SD Katolik Sta. Marietha Tataaran II</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logo.jpg">
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+    <img src="images/logo.jpg" class="logo">
+    <h1>SD Katolik Sta. Marietha Tataaran II</h1>
+</div>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="profil.html">Profil</a>
+    <a href="berita.html">Berita</a>
+    <a href="galeri.html" class="active">Galeri</a>
+    <a href="kontak.html">Kontak</a>
+</nav>
+
+<h2>Galeri Kegiatan</h2>
+
+<h3>Lomba 17 Agustus</h3>
+<div class="galeri">
+    <a href="#lomba1"><img src="images/lomba1.jpeg"></a>
+    <a href="#lomba2"><img src="images/lomba2.jpeg"></a>
+</div>
+
+<h3>Ibadah Bersama</h3>
+<div class="galeri">
+    <a href="#ibadah1"><img src="images/ibadah1.jpeg"></a>
+    <a href="#ibadah2"><img src="images/ibadah2.jpeg"></a>
+</div>
+
+<h3>Kerja Bakti</h3>
+<div class="galeri">
+    <a href="#bakti1"><img src="images/kegiatan1.jpeg"></a>
+    <a href="#bakti2"><img src="images/kegiatan2.jpeg"></a>
+    <a href="#bakti3"><img src="images/kegiatan3.jpeg"></a>
+</div>
+
+<div id="bakti1" class="popup">
+    <a href="#" class="close">×</a>
+    <img src="images/kegiatan1.jpeg">
+</div>
+
+<div id="bakti2" class="popup">
+    <a href="#" class="close">×</a>
+    <img src="images/kegiatan2.jpeg">
+</div>
+
+</div>
+
+<footer>
+    <p><strong>SD Katolik Sta. Marietha Tataaran II</strong></p>
+    <p>Email: sdkatoliktataaran@gmail.com</p>
+    <p>Telepon: 081356939800</p>
+    <p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script>
+document.querySelectorAll('.popup').forEach(popup => {
+    popup.addEventListener('click', function(e) {
+        // kalau klik area gelap (bukan gambar)
+        if (e.target === this) {
+            window.location.hash = "";
+        }
+    });
+});
+</script>
+</body>
+</html>
